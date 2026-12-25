@@ -11,3 +11,5 @@
 | VCC | Use module-specific rated supply |
 
 **Safety:** MQ135 breakout boards are often powered from 5V and their AO output may exceed 3.3V. Measure/verify the output and use a suitable divider or level-conditioning circuit before GPIO34. Never apply 5V directly to an ESP32 GPIO.
+
+<img width="943" height="627" alt="image" src="https://github.com/user-attachments/assets/bffad29a-3c20-420d-bbf3-fa22206f2454" />
